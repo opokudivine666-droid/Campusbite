@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; object-src 'none'; base-uri 'none'">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Menu | CampusBite</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#content">Skip to content</a>
+  <header>
+    <p>Campus<span>Bite</span></p>
+    <nav aria-label="Main">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="menu.html" aria-current="page">Menu</a></li>
+        <li><a href="cart.html">Cart</a></li>
+        <li><a href="help.html">Help</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="content">
+    <h1>Menu</h1>
+    <label for="search">Search food</label>
+    <input type="search" id="search" maxlength="40">
+
+    <label for="category">Category</label>
+    <select id="category">
+      <option value="all">All</option>
+      <option value="Meals">Meals</option>
+      <option value="Snacks">Snacks</option>
+      <option value="Drinks">Drinks</option>
+    </select>
+
+    <p id="status" role="status"></p>
+    <ul id="menu-list"></ul>
+  </main>
+
+  <footer>
+    <p>Sample menu for a student project. Pay when you pick up.</p>
+  </footer>
+</body>
+</html>

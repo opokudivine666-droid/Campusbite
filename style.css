@@ -1,0 +1,376 @@
+/* Colours in one place */
+:root {
+  --ink: #23180f;
+  --paper: #fffdf8;
+  --green: #14532d;
+  --orange: #f59e0b;
+  --red: #b3261e;
+  --line: #7a6a58;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Trebuchet MS", "Segoe UI", sans-serif;
+  line-height: 1.5;
+  color: var(--ink);
+  background: var(--paper);
+}
+
+/* Header and navigation */
+header {
+  background: var(--green);
+  color: white;
+  border-bottom: 6px solid var(--orange);
+  padding: 1rem;
+}
+
+header p {
+  margin: 0 0 0.5rem;
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+nav ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+nav a {
+  display: block;
+  padding: 0.4rem 0.8rem;
+  color: white;
+  border-radius: 4px;
+}
+
+nav a[aria-current="page"] {
+  background: white;
+  color: var(--green);
+}
+
+/* Page layout */
+main,
+footer {
+  max-width: 50rem;
+  margin: 0 auto;
+  padding: 1rem;
+}
+
+h1 {
+  font-size: 2rem;
+  line-height: 1.2;
+}
+
+main a {
+  color: var(--green);
+  font-weight: bold;
+}
+
+/* Forms and buttons */
+label {
+  display: block;
+  margin-top: 1rem;
+  font-weight: bold;
+}
+
+input,
+select,
+button {
+  font: inherit;
+  padding: 0.6rem;
+  border: 1px solid var(--line);
+  border-radius: 4px;
+}
+
+input,
+select {
+  width: 100%;
+  background: white;
+  color: var(--ink);
+}
+
+button {
+  background: var(--green);
+  border-color: var(--green);
+  color: white;
+  cursor: pointer;
+}
+
+#message {
+  color: var(--red);
+  font-weight: bold;
+}
+
+/* Keyboard focus */
+a:focus-visible,
+input:focus-visible,
+select:focus-visible,
+button:focus-visible {
+  outline: 3px solid var(--ink);
+  outline-offset: 2px;
+}
+
+header a:focus-visible {
+  outline-color: var(--orange);
+}
+
+/* Skip link: hidden until a keyboard user reaches it */
+.skip {
+  position: absolute;
+  left: -999px;
+}
+
+.skip:focus {
+  position: static;
+  display: block;
+  padding: 0.5rem 1rem;
+}
+
+/* Menu and cart (filled by JavaScript in Step 4) */
+#menu-list,
+#cart-list {
+  list-style: none;
+  padding: 0;
+}
+
+/* Cards fit as many columns as the screen allows */
+#menu-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(14rem, 1fr));
+  gap: 1rem;
+}
+
+#menu-list li {
+  background: white;
+  border: 1px solid var(--line);
+  border-top: 5px solid var(--orange);
+  border-radius: 6px;
+  padding: 1rem;
+}
+
+#cart-list li {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem;
+  border-bottom: 1px solid var(--line);
+  padding: 0.75rem 0;
+}
+
+/* The item name takes the spare space */
+#cart-list li span:first-child {
+  flex: 1;
+  min-width: 10rem;
+}
+
+/* Small phones */
+@media (max-width: 30rem) {
+  button[type="submit"] {
+    width: 100%;
+  }
+}
+
+/* ----- Home page ----- */
+header {
+  background: #06280f;
+}
+
+header p span {
+  color: #ffc107;
+}
+
+main {
+  max-width: 70rem;
+}
+
+.hero {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1rem;
+  background: #06280f;
+  color: white;
+  border-radius: 1rem;
+  padding: 1.5rem;
+}
+
+.hero div,
+.hero img {
+  flex: 1 1 18rem;
+  min-width: 0;
+}
+
+.hero img {
+  width: 100%;
+  height: auto;
+  border-radius: 1rem;
+}
+
+.hero h1 {
+  font-size: clamp(2.5rem, 8vw, 4.5rem);
+  line-height: 1.05;
+  margin: 0;
+}
+
+.hero h1 span {
+  display: block;
+  font-size: 0.7em;
+}
+
+.hero em {
+  color: #ffc107;
+  font-style: normal;
+  text-decoration: underline;
+}
+
+main a.big-button,
+main a.outline-button {
+  display: inline-block;
+  text-decoration: none;
+  padding: 0.7rem 1.4rem;
+  margin: 0.25rem 0.25rem 0.25rem 0;
+  border-radius: 2rem;
+  border: 2px solid #ffc107;
+}
+
+main a.big-button {
+  background: #ffc107;
+  color: var(--ink);
+}
+
+main a.outline-button {
+  border-color: white;
+  color: white;
+}
+
+.hero a:focus-visible,
+.banner a:focus-visible {
+  outline-color: white;
+}
+
+.features,
+.picks,
+.tiles {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(13rem, 1fr));
+  gap: 1rem;
+  list-style: none;
+  padding: 0;
+}
+
+.features {
+  background: #f6f2ec;
+  border-radius: 1rem;
+  padding: 1rem;
+}
+
+.features strong {
+  display: block;
+}
+
+.picks li {
+  background: white;
+  border-radius: 1rem;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.15);
+  overflow: hidden;
+  padding-bottom: 1rem;
+}
+
+.picks img {
+  width: 100%;
+  height: auto;
+}
+
+.picks h3,
+.picks p,
+.picks button {
+  margin: 0.5rem 0.75rem 0;
+}
+
+.tiles li {
+  background: #fdecc8;
+  border-radius: 1rem;
+  padding: 1rem;
+}
+
+.banner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  background: #06280f;
+  color: white;
+  border-radius: 1rem;
+  padding: 1rem 1.5rem;
+}
+
+.banner h2,
+.banner p {
+  margin: 0;
+}
+
+/* ----- Menu cards ----- */
+#menu-list li {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 0 0 1rem;
+  border: 0;
+  border-radius: 1rem;
+  overflow: hidden;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.15);
+  transition: transform 0.2s;
+}
+
+#menu-list li:hover {
+  transform: translateY(-4px);
+}
+
+#menu-list img {
+  width: 100%;
+  aspect-ratio: 274 / 148;
+  object-fit: cover;
+}
+
+#menu-list span,
+#menu-list h2,
+#menu-list p,
+#menu-list button {
+  margin: 0.5rem 0.75rem 0;
+}
+
+#menu-list span {
+  background: #fdecc8;
+  border-radius: 1rem;
+  padding: 0 0.75rem;
+  font-size: 0.85rem;
+}
+
+#menu-list h2 {
+  font-size: 1.15rem;
+}
+
+#menu-list p {
+  color: var(--green);
+  font-weight: bold;
+  font-size: 1.2rem;
+}
+
+#menu-list button {
+  margin-top: auto; /* keeps the buttons level */
+  align-self: stretch;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  #menu-list li {
+    transition: none;
+  }
+}

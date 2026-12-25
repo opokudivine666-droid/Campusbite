@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; object-src 'none'; base-uri 'none'">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home | CampusBite</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#content">Skip to content</a>
+  <header>
+    <p>Campus<span>Bite</span></p>
+    <nav aria-label="Main">
+      <ul>
+        <li><a href="index.html" aria-current="page">Home</a></li>
+        <li><a href="menu.html">Menu</a></li>
+        <li><a href="cart.html">Cart</a></li>
+        <li><a href="help.html">Help</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="content">
+    <section class="hero">
+      <div>
+        <h1>Hungry? <span>Skip the <em>queue!</em></span></h1>
+        <p>Order between lectures and pick your food up when it suits you.</p>
+        <a class="big-button" href="menu.html">Order now</a>
+        <a class="outline-button" href="menu.html">View menu</a>
+      </div>
+      <img src="images/hero.jpg" alt="Plate of jollof rice, chicken, salad and fried plantain" width="609" height="315">
+    </section>
+
+    <ul class="features">
+      <li><strong>⚡ Fast ordering</strong>In just a few taps</li>
+      <li><strong>✅ Checked details</strong>Before you send</li>
+      <li><strong>🛍️ Easy pickup</strong>When it suits you</li>
+      <li><strong>😊 Great food</strong>Campus favourites</li>
+    </ul>
+
+    <section>
+      <h2>Popular picks</h2>
+      <p><a href="menu.html">View all</a></p>
+      <p id="status" role="status"></p>
+      <ul class="picks">
+        <li>
+          <img src="images/jollof.jpg" alt="Jollof rice and chicken" width="274" height="148">
+          <h3>Jollof rice and chicken</h3>
+          <p><strong>GH₵ 35</strong></p>
+          <button type="button" data-add="jollof" aria-label="Add Jollof rice and chicken to cart">Add +</button>
+        </li>
+        <li>
+          <img src="images/fried-rice.jpg" alt="Fried rice and chicken" width="274" height="148">
+          <h3>Fried rice and chicken</h3>
+          <p><strong>GH₵ 32</strong></p>
+          <button type="button" data-add="fried-rice" aria-label="Add Fried rice and chicken to cart">Add +</button>
+        </li>
+        <li>
+          <img src="images/banku.jpg" alt="Banku and tilapia" width="274" height="148">
+          <h3>Banku and tilapia</h3>
+          <p><strong>GH₵ 40</strong></p>
+          <button type="button" data-add="banku" aria-label="Add Banku and tilapia to cart">Add +</button>
+        </li>
+        <li>
+          <img src="images/pizza.jpg" alt="Meat lovers pizza" width="274" height="148">
+          <h3>Meat lovers pizza</h3>
+          <p><strong>GH₵ 70</strong></p>
+          <button type="button" data-add="pizza" aria-label="Add Meat lovers pizza to cart">Add +</button>
+        </li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>How it works</h2>
+      <ol class="tiles">
+        <li><h3>1. Pick your food</h3><p>Add it to your cart.</p></li>
+        <li><h3>2. Set a time</h3><p>Enter your name, phone number and pickup time.</p></li>
+        <li><h3>3. Send it</h3><p>Send on WhatsApp and wait for the vendor to confirm.</p></li>
+      </ol>
+    </section>
+
+    <section class="banner">
+      <div>
+        <h2>🎓 Fuel your studies</h2>
+        <p>Good food. Better focus.</p>
+      </div>
+      <a class="big-button" href="menu.html">Order now</a>
+    </section>
+  </main>
+
+  <footer>
+    <p>Sample menu for a student project. Pay when you pick up.</p>
+  </footer>
+</body>
+</html>

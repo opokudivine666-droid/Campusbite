@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; object-src 'none'; base-uri 'none'">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cart | CampusBite</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#content">Skip to content</a>
+  <header>
+    <p>Campus<span>Bite</span></p>
+    <nav aria-label="Main">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="menu.html">Menu</a></li>
+        <li><a href="cart.html" aria-current="page">Cart</a></li>
+        <li><a href="help.html">Help</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="content">
+    <h1>Cart and order</h1>
+    <ul id="cart-list"></ul>
+    <p role="status">Total: GH₵ <span id="total">0</span></p>
+
+    <section>
+      <h2>Your details</h2>
+      <form id="order-form" novalidate>
+        <label for="name">Name</label>
+        <input type="text" id="name" maxlength="50" autocomplete="name" required>
+
+        <label for="phone">Phone number (10 digits)</label>
+        <input type="tel" id="phone" maxlength="10" autocomplete="tel" required>
+
+        <label for="time">Pickup time</label>
+        <input type="time" id="time" required>
+
+        <p id="message" role="alert"></p>
+        <button type="submit">Send order on WhatsApp</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>Sample menu for a student project. Pay when you pick up.</p>
+  </footer>
+</body>
+</html>
