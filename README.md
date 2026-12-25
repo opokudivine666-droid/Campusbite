@@ -2,7 +2,7 @@
 
 A web app that lets students view a campus food menu and send an order to a vendor on WhatsApp, so they can skip the queue.
 
-**Live site:** (paste your GitHub Pages link here)
+**Live site:** (https://opokudivine666-droid.github.io/Campusbite/)
 
 ## Features
 - Menu with pictures, search and category filter
@@ -37,5 +37,5 @@ Typed text is never run as code, form input is checked and a Content Security Po
 - One vendor only
 
 ## Credits
-- Photos: (say where your design image came from)
+- Photos: (downloaded from pinterest and other source)
 - AI help: Claude helped write the code (adjust to match your course rules)
